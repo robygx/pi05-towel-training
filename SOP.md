@@ -8,7 +8,7 @@
 
 建议同机 2 张 80 GB GPU，例如 H800、H100、A100 或 A800，主机内存 128 GB 以上，Linux x86_64，Python 3.11 带 venv、ensurepip，安装 Git 和 tar。以下以可写的独立数据盘 `/data` 为例。建议预留 500 GB。数据约 12.22 GB，权重约 12.44 GB，另需环境、缓存与训练断点。训练启动前脚本要求至少 300 GiB 可用。
 
-有仓库读权限时执行下方命令。**收到交接 ZIP 时**，直接解压到 `/data`，确保 `/data/pi05-towel-training/run.py` 存在，跳过 git clone。私有 GitHub 仓库和两个公开 HF 下载地址使用各自的访问权限。
+代码仓库、训练数据和初始模型均可免登录下载。推荐用下方命令克隆代码。也可以[下载代码 ZIP](https://github.com/robygx/pi05-towel-training/archive/refs/heads/main.zip)，解压后将目录名从 `pi05-towel-training-main` 改为 `pi05-towel-training`，放到 `/data` 下并跳过 git clone。两种方式都应能找到 `/data/pi05-towel-training/run.py`。数据和模型由第 3 节的脚本自动下载。
 
 ```bash
 cd /data
