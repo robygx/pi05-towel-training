@@ -1,0 +1,83 @@
+{
+  "repo": "hw-arm-towel/pi05-encos-fold-towel-93",
+  "revision": "9ee61a6e02da8d26c28180a619a12baca313d73f",
+  "subfolder": "towel-fold-edited-301-from-pi05-base-step-50000",
+  "files": {
+    "assets/encos_edited301_train/norm_stats.json": [
+      3808,
+      "b3472d2462da285ea1d5a521ddb9f3e0d57fba778bf8b03daa6859745855bc41"
+    ],
+    "params/_METADATA": [
+      23512,
+      "45c1bdc939ee0476d7756f1fb8ea785678c6901334337c0c633a2b4742c3ecb5"
+    ],
+    "params/_sharding": [
+      13974,
+      "4349436f3db37d46112a110b7bb05a41187626fe82f98e6b171369b9f1c310a7"
+    ],
+    "params/array_metadatas/process_0": [
+      9100,
+      "97756b936d81acae1b4b71791e1182f9e3bb5e178e4a8602601f9f00e9641b8f"
+    ],
+    "params/d/f0e43af8e60803f0ab9ad699feae9ce4": [
+      2643,
+      "8603494f1588fd77ce3fc702d889db118aa77ddb04016bbad802303cbc0a79c9"
+    ],
+    "params/manifest.ocdbt": [
+      118,
+      "4e3ad988bb2c2a02b29d2f144ae5cc73a7c255f58aa0214fe6d42d17bdec145f"
+    ],
+    "params/ocdbt.process_0/d/18b12df5a91d7a41e385aca9ae5758ee": [
+      6738092,
+      "05db322f106cc9dc72d529607df421bde57263fcff1daf849d43c5425c997e9c"
+    ],
+    "params/ocdbt.process_0/d/2ba0e21a7c83e169e565d4a6c7c33a33": [
+      3219072773,
+      "2237c55ed664d58e6f446e1ecfc008a4a222855b226703d2bc795af5ad377315"
+    ],
+    "params/ocdbt.process_0/d/48394a8c668b4c12aa8cbadcb8a6e3a2": [
+      241104077,
+      "8f6e119ad198b50fda3b010992cae105e5a8a0570dae5d518f8d3ca9540cb514"
+    ],
+    "params/ocdbt.process_0/d/4df34fe0a612ba0c332d77da3f86ca58": [
+      219,
+      "2291c82a77115e1b38a94d245570ce162f40c50e1fafa3deaeb6c6f6ae1c499c"
+    ],
+    "params/ocdbt.process_0/d/59eb170d199132390dbfc3b12dcb2f48": [
+      5477,
+      "0ec04a7e58878ef8b8e0956d454cca33cf075ed890562671e1ff234dbf04764d"
+    ],
+    "params/ocdbt.process_0/d/5e4c8e9119aa7f5b1bdb86bbf1ea6625": [
+      2628,
+      "d718fc091d8f0277766b2d5d57468acdc01d2604dacc1f87519e1e32e35e782e"
+    ],
+    "params/ocdbt.process_0/d/7c89378adc1682d9081371addf3e55bd": [
+      1647003065,
+      "763180acee94bca930198dea68f71546af77f16e5571accad6c872ace8a8aaed"
+    ],
+    "params/ocdbt.process_0/d/8c142fbb4cdac0e42f8ba971bbb899f3": [
+      2240291869,
+      "ba0fe7b55459c65db29e947ab747814eb16e97da8a11e16ee5faa1c027fcbed5"
+    ],
+    "params/ocdbt.process_0/d/998dbec30a8c1c91a7485b2fc983b8de": [
+      2240299446,
+      "9f7b7cfd65cd9e791dc2bcdcef95ec767817ee336cbf1025564a4ede968a18b9"
+    ],
+    "params/ocdbt.process_0/d/c06a00e1e92dd369816fee20b9509c64": [
+      2812055713,
+      "fe6f662e6f2735d5196052afa4516c85610ebb248befa30da6b5f1ee63920af7"
+    ],
+    "params/ocdbt.process_0/d/c2f8d9c2662419260123fb27fd50cca1": [
+      34606306,
+      "fbe3150038de0b36bfe3539dcadd628c13d8219ee3fa081fe883733a9cabfdf5"
+    ],
+    "params/ocdbt.process_0/d/e44b977f214ebcabe9c7affbd7af7796": [
+      1149,
+      "125bd72b0d8578cfea05b187728c84bb77f214f4cf51d094a13fa26c6521454f"
+    ],
+    "params/ocdbt.process_0/manifest.ocdbt": [
+      490,
+      "f4b681e4a54aa004af396babc64715a635d141eb8eee5b8dcf69745dffc420dd"
+    ]
+  }
+}
